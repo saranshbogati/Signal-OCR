@@ -1,0 +1,49 @@
+services:
+  signal-ocr:
+    build: .
+    container_name: signal-ocr-extractor
+    volumes:
+      - ./screenshots:/app/screenshots:ro
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["python", "improved_signal_extractor.py", "--extract", "/app/screenshots", "--output", "/app/output"]
+
+  signal-ocr-interactive:
+    build: .
+    volumes:
+      - ./screenshots:/app/screenshots:ro
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+      # Set default paths as environment variables
+      - DEFAULT_SCREENSHOTS_PATH=/app/screenshots
+      - DEFAULT_OUTPUT_PATH=/app/output
+    entrypoint: ["python", "improved_signal_extractor.py"]
+    
+  # Convenience services for common tasks
+  extract:
+    build: .
+    volumes:
+      - ./screenshots:/app/screenshots:ro
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["python", "improved_signal_extractor.py", "--extract", "/app/screenshots", "--output", "/app/output"]
+    
+  search:
+    build: .
+    volumes:
+      - ./screenshots:/app/screenshots:ro  
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    entrypoint: ["python", "improved_signal_extractor.py", "--output", "/app/output", "--search"]
+    
+  stats:
+    build: .
+    volumes:
+      - ./output:/app/output
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["python", "improved_signal_extractor.py", "--output", "/app/output", "--stats"]

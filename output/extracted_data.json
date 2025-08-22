@@ -1,0 +1,104 @@
+{
+  "conversations": [
+    {
+      "message_id": "msg_001",
+      "screenshot_file": "IMG_898EFE66AC65-1.jpeg",
+      "sender": "Self",
+      "timestamp": "Unknown",
+      "message_content": "Hi",
+      "bubble_type": "sent",
+      "bubble_position": {
+        "x": 1086,
+        "y": 929,
+        "width": 102,
+        "height": 108
+      },
+      "confidence_score": 0.6,
+      "tags": [
+        "short"
+      ]
+    },
+    {
+      "message_id": "msg_002",
+      "screenshot_file": "IMG_898EFE66AC65-1.jpeg",
+      "sender": "Self",
+      "timestamp": "Unknown",
+      "message_content": "Thisisatestmessage",
+      "bubble_type": "sent",
+      "bubble_position": {
+        "x": 627,
+        "y": 1043,
+        "width": 561,
+        "height": 108
+      },
+      "confidence_score": 0.7,
+      "tags": [
+        "test",
+        "short"
+      ]
+    },
+    {
+      "message_id": "msg_003",
+      "screenshot_file": "IMG_898EFE66AC65-1.jpeg",
+      "sender": "Self",
+      "timestamp": "Unknown",
+      "message_content": "Canyoureallyencryptmessages",
+      "bubble_type": "sent",
+      "bubble_position": {
+        "x": 378,
+        "y": 1157,
+        "width": 810,
+        "height": 108
+      },
+      "confidence_score": 0.7,
+      "tags": [
+        "encryption",
+        "short"
+      ]
+    },
+    {
+      "message_id": "msg_004",
+      "screenshot_file": "IMG_898EFE66AC65-1.jpeg",
+      "sender": "Self",
+      "timestamp": "Unknown",
+      "message_content": "Pleasefinishtheprojectbythisweek",
+      "bubble_type": "sent",
+      "bubble_position": {
+        "x": 291,
+        "y": 1271,
+        "width": 897,
+        "height": 108
+      },
+      "confidence_score": 0.7,
+      "tags": [
+        "work",
+        "short"
+      ]
+    },
+    {
+      "message_id": "msg_005",
+      "screenshot_file": "IMG_898EFE66AC65-1.jpeg",
+      "sender": "Self",
+      "timestamp": "Unknown",
+      "message_content": "Wholetthedogsoutnow",
+      "bubble_type": "sent",
+      "bubble_position": {
+        "x": 477,
+        "y": 1385,
+        "width": 711,
+        "height": 111
+      },
+      "confidence_score": 0.7,
+      "tags": [
+        "personal",
+        "short"
+      ]
+    }
+  ],
+  "metadata": {
+    "processed_at": "2025-08-22T21:52:52.528837",
+    "total_screenshots": 1,
+    "total_messages": 5,
+    "processing_method": "bubble_detection"
+  }
+}
